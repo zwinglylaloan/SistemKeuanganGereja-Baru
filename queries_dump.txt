@@ -1,0 +1,392 @@
+
+--- .\auth\lupa_password.php ---
+SELECT * FROM users
+DELETE FROM reset_password
+INSERT INTO reset_password (id_user, token, created_at, expired_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+
+--- .\auth\proses_login.php ---
+SELECT * FROM `users`
+UPDATE TIMESTAMPS LAST LOGIN (Mencatat waktu masuk terakhir ke database) $id_user_aktif = $user_data[
+UPDATE `users` SET `last_login` = NOW()
+INSERT INTO `activity_logs` (`id_user`, `aktivitas`, `waktu`, `id_gereja`)
+
+--- .\config\koneksi.php ---
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+
+--- .\libs\PHPMailer\get_oauth_token.php ---
+Select Provider</h1> <input type=
+
+--- .\libs\PHPMailer\src\PHPMailer.php ---
+select Which pattern to use * * @return bool */ public static function validateAddress($address, $patternselect = null) { if (null === $patternselect) { $patternselect = static::$validator
+Select the encoding that produces the shortest output and/or prevents corruption. if ($matchcount > strlen($str) / 3) { //More than 1/3 of the content needs encoding, use B-encode. $encoding =
+
+--- .\libs\PHPMailer\src\SMTP.php ---
+select failed (
+select returns false when the `select` system call is interrupted //by an incoming signal, try the select again if ( stripos($message,
+select [
+select timed-out in (
+
+--- .\SistemKeuanganGereja\auth\lupa_password.php ---
+SELECT * FROM users
+DELETE FROM reset_password
+INSERT INTO reset_password (id_user, token, created_at, expired_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+
+--- .\SistemKeuanganGereja\auth\proses_login.php ---
+SELECT * FROM `users`
+UPDATE TIMESTAMPS LAST LOGIN (Mencatat waktu masuk terakhir ke database) $id_user_aktif = $user_data[
+UPDATE `users` SET `last_login` = NOW()
+INSERT INTO `activity_logs` (`id_user`, `aktivitas`, `waktu`, `id_gereja`)
+
+--- .\SistemKeuanganGereja\config\koneksi.php ---
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+
+--- .\SistemKeuanganGereja\libs\PHPMailer\get_oauth_token.php ---
+Select Provider</h1> <input type=
+
+--- .\SistemKeuanganGereja\libs\PHPMailer\src\PHPMailer.php ---
+select Which pattern to use * * @return bool */ public static function validateAddress($address, $patternselect = null) { if (null === $patternselect) { $patternselect = static::$validator
+Select the encoding that produces the shortest output and/or prevents corruption. if ($matchcount > strlen($str) / 3) { //More than 1/3 of the content needs encoding, use B-encode. $encoding =
+
+--- .\SistemKeuanganGereja\libs\PHPMailer\src\SMTP.php ---
+select failed (
+select returns false when the `select` system call is interrupted //by an incoming signal, try the select again if ( stripos($message,
+select [
+select timed-out in (
+
+--- .\SistemKeuanganGereja\templates\sidebar_admin.php ---
+SELECT nama_gereja, email_gereja FROM churches
+
+--- .\SistemKeuanganGereja\tenant\proses_register.php ---
+SELECT id_user FROM users
+INSERT INTO churches (nama_gereja, alamat, no_telp, email_gereja, created_at, updated_at)
+INSERT INTO users (nama, username, email, password, role, id_gereja, status_akun, created_at, updated_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+
+--- .\SistemKeuanganGereja\views\dashboard_admin.php ---
+SELECT nama_gereja FROM churches
+SELECT SUM(jumlah) AS total FROM transactions
+SELECT SUM(jumlah) AS total FROM transactions
+SELECT SUM(jumlah) AS total FROM transactions
+SELECT SUM(jumlah) AS total FROM transactions
+SELECT COUNT(id_transaksi) AS total_trx FROM transactions
+SELECT COUNT(id_transaksi) AS total_trx FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT c.nama_kategori, SUM(t.jumlah) as total FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT token, status, created_at FROM transparency_links
+SELECT l.*, u.nama FROM activity_logs l JOIN users u ON l.id_user = u.id_user
+
+--- .\SistemKeuanganGereja\views\jemaat_view.php ---
+SELECT tl.*, c.nama_gereja, c.id_gereja, r.periode as periode_laporan, r.jenis_laporan, r.id_laporan as id_laporan_arsip FROM transparency_links tl LEFT JOIN churches c ON tl.id_gereja = c.id_gereja LEFT JOIN reports r ON tl.id_laporan = r.id_laporan
+Update Counter Tampilan otomatis saat jemaat membuka halaman mysqli_query($koneksi,
+UPDATE transparency_links SET total_views = total_views + 1
+SELECT SUM(jumlah) as total FROM transactions t $where_sub AND t.jenis =
+SELECT SUM(jumlah) as total FROM transactions t $where_sub AND t.jenis =
+SELECT k.nama_kategori, SUM(t.jumlah) as total FROM transactions t LEFT JOIN categories k ON t.id_kategori = k.id_kategori $where_sub GROUP BY t.id_kategori ORDER BY total DESC
+SELECT SUM(jumlah) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT t.*, k.nama_kategori FROM transactions t LEFT JOIN categories k ON t.id_kategori = k.id_kategori $where_sub ORDER BY t.tanggal ASC, t.id_transaksi ASC
+
+--- .\SistemKeuanganGereja\views\kategori.php ---
+INSERT INTO categories (nama_kategori, deskripsi, warna_kategori, id_gereja, created_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+Update Data & Warna (Gambar 3) if (isset($_GET[
+UPDATE categories SET nama_kategori=
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT id_transaksi FROM transactions
+SELECT nama_kategori FROM categories
+DELETE FROM categories
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT * FROM categories
+SELECT COUNT(id_kategori) as total FROM categories
+SELECT SUM(jumlah) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT * FROM categories
+SELECT COUNT(id_transaksi) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+
+--- .\SistemKeuanganGereja\views\laporan.php ---
+SELECT * FROM reports
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT SUM(jumlah) as total FROM transactions $where_calc AND jenis=
+SELECT SUM(jumlah) as total FROM transactions $where_calc AND jenis=
+DELETE FROM reports
+INSERT INTO reports (periode, jenis_laporan, total_pemasukan, total_pengeluaran, saldo_akhir, id_gereja, created_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT periode FROM reports
+DELETE FROM reports
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT COUNT(id_laporan) as total FROM reports
+SELECT COUNT(id_laporan) as total FROM reports
+SELECT COUNT(id_laporan) as total FROM reports
+SELECT COUNT(id_laporan) as total FROM reports
+SELECT * FROM reports
+SELECT c.id_kategori, c.nama_kategori FROM categories c
+SELECT SUM(jumlah) as total FROM transactions t $where_sub AND t.id_kategori=
+SELECT SUM(jumlah) as total FROM transactions t $where_sub AND t.id_kategori=
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori $where_sub ORDER BY t.tanggal ASC, t.id_transaksi ASC
+select name=
+select name=
+select id=
+SELECT * FROM reports
+
+--- .\SistemKeuanganGereja\views\log_aktivitas.php ---
+SELECT COUNT(id_log) as total FROM activity_logs
+SELECT COUNT(id_log) as total FROM activity_logs
+SELECT COUNT(id_log) as total FROM activity_logs
+SELECT COUNT(id_log) as total FROM activity_logs
+select name=
+select name=
+SELECT DISTINCT u.nama FROM activity_logs l JOIN users u ON l.id_user = u.id_user
+SELECT l.*, u.nama, u.role FROM activity_logs l JOIN users u ON l.id_user = u.id_user $where_clause ORDER BY l.id_log DESC
+
+--- .\SistemKeuanganGereja\views\pengguna.php ---
+SELECT id_user FROM users
+INSERT INTO users (nama, username, email, password, role, status_akun, id_gereja, created_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+UPDATE users SET nama=
+UPDATE users SET nama=
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT nama, status_akun FROM users
+UPDATE users SET status_akun =
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT id_user, nama, username, email, role, status_akun FROM users
+SELECT COUNT(id_user) as total FROM users
+SELECT COUNT(id_user) as total FROM users
+SELECT COUNT(id_user) as total FROM users
+SELECT * FROM users
+select name=
+select name=
+
+--- .\SistemKeuanganGereja\views\profil.php ---
+UPDATE TENANT // ======================================================== if ($_SERVER[
+SELECT logo_gereja FROM churches
+update =
+UPDATE churches SET nama_gereja =
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT * FROM churches
+
+--- .\SistemKeuanganGereja\views\profil_saya.php ---
+UPDATE DATA PERSONAL USER) // ======================================================== if ($_SERVER[
+update =
+UPDATE users SET nama =
+update =
+UPDATE users SET nama =
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT * FROM users
+
+--- .\SistemKeuanganGereja\views\proses_pencarian.php ---
+SELECT id_transaksi, jenis, jumlah, keterangan, tanggal FROM transactions
+SELECT id_laporan, periode, jenis_laporan, saldo_akhir FROM reports
+SELECT id_kategori, nama_kategori, warna_kategori, deskripsi FROM categories
+
+--- .\SistemKeuanganGereja\views\transaksi.php ---
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+DELETE FROM transactions
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT data_draft, waktu_simpan FROM transaction_drafts
+DELETE FROM transaction_drafts
+INSERT INTO transaction_drafts (id_user, id_gereja, data_draft, waktu_simpan)
+SELECT nama_kategori FROM categories
+UPDATE DATA TRANSAKSI $query_exe =
+UPDATE transactions SET jenis=
+INSERT INTO transactions (jenis, jumlah, tanggal, keterangan, id_kategori, id_gereja, created_at)
+DELETE FROM transaction_drafts
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT SUM(t.jumlah) as total FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori $where_clause AND t.jenis=
+SELECT SUM(t.jumlah) as total FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori $where_clause AND t.jenis=
+select name=
+select name=
+SELECT * FROM categories
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori $where_clause ORDER BY t.tanggal DESC, t.id_transaksi DESC
+select name=
+SELECT * FROM categories
+
+--- .\SistemKeuanganGereja\views\transparansi.php ---
+INSERT INTO transparency_links (token, id_laporan, id_gereja, status, total_views, created_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+UPDATE transparency_links SET status=
+SELECT tl.*, r.periode, r.jenis_laporan FROM transparency_links tl LEFT JOIN reports r ON tl.id_laporan = r.id_laporan
+SELECT COUNT(id_tautan) as total FROM transparency_links
+SELECT COUNT(id_tautan) as total FROM transparency_links
+SELECT SUM(total_views) as total FROM transparency_links
+SELECT nama_gereja FROM churches
+SELECT tl.*, r.periode, r.jenis_laporan FROM transparency_links tl LEFT JOIN reports r ON tl.id_laporan = r.id_laporan
+select name=
+SELECT id_laporan, periode, jenis_laporan FROM reports
+select name=
+
+--- .\templates\sidebar_admin.php ---
+SELECT nama_gereja, email_gereja FROM churches
+
+--- .\tenant\proses_register.php ---
+SELECT id_user FROM users
+INSERT INTO churches (nama_gereja, alamat, no_telp, email_gereja, created_at, updated_at)
+INSERT INTO users (nama, username, email, password, role, id_gereja, status_akun, created_at, updated_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+
+--- .\views\dashboard_admin.php ---
+SELECT nama_gereja FROM churches
+SELECT SUM(jumlah) AS total FROM transactions
+SELECT SUM(jumlah) AS total FROM transactions
+SELECT SUM(jumlah) AS total FROM transactions
+SELECT SUM(jumlah) AS total FROM transactions
+SELECT COUNT(id_transaksi) AS total_trx FROM transactions
+SELECT COUNT(id_transaksi) AS total_trx FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT c.nama_kategori, SUM(t.jumlah) as total FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT token, status, created_at FROM transparency_links
+SELECT l.*, u.nama FROM activity_logs l JOIN users u ON l.id_user = u.id_user
+
+--- .\views\jemaat_view.php ---
+SELECT tl.*, c.nama_gereja, c.id_gereja, r.periode as periode_laporan, r.jenis_laporan, r.id_laporan as id_laporan_arsip FROM transparency_links tl LEFT JOIN churches c ON tl.id_gereja = c.id_gereja LEFT JOIN reports r ON tl.id_laporan = r.id_laporan
+Update Counter Tampilan otomatis saat jemaat membuka halaman mysqli_query($koneksi,
+UPDATE transparency_links SET total_views = total_views + 1
+SELECT SUM(jumlah) as total FROM transactions t $where_sub AND t.jenis =
+SELECT SUM(jumlah) as total FROM transactions t $where_sub AND t.jenis =
+SELECT k.nama_kategori, SUM(t.jumlah) as total FROM transactions t LEFT JOIN categories k ON t.id_kategori = k.id_kategori $where_sub GROUP BY t.id_kategori ORDER BY total DESC
+SELECT SUM(jumlah) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT t.*, k.nama_kategori FROM transactions t LEFT JOIN categories k ON t.id_kategori = k.id_kategori $where_sub ORDER BY t.tanggal ASC, t.id_transaksi ASC
+
+--- .\views\kategori.php ---
+INSERT INTO categories (nama_kategori, deskripsi, warna_kategori, id_gereja, created_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+Update Data & Warna (Gambar 3) if (isset($_GET[
+UPDATE categories SET nama_kategori=
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT id_transaksi FROM transactions
+SELECT nama_kategori FROM categories
+DELETE FROM categories
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT * FROM categories
+SELECT COUNT(id_kategori) as total FROM categories
+SELECT SUM(jumlah) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT * FROM categories
+SELECT COUNT(id_transaksi) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+SELECT SUM(jumlah) as total FROM transactions
+
+--- .\views\laporan.php ---
+SELECT * FROM reports
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT SUM(jumlah) as total FROM transactions $where_calc AND jenis=
+SELECT SUM(jumlah) as total FROM transactions $where_calc AND jenis=
+DELETE FROM reports
+INSERT INTO reports (periode, jenis_laporan, total_pemasukan, total_pengeluaran, saldo_akhir, id_gereja, created_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT periode FROM reports
+DELETE FROM reports
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT COUNT(id_laporan) as total FROM reports
+SELECT COUNT(id_laporan) as total FROM reports
+SELECT COUNT(id_laporan) as total FROM reports
+SELECT COUNT(id_laporan) as total FROM reports
+SELECT * FROM reports
+SELECT c.id_kategori, c.nama_kategori FROM categories c
+SELECT SUM(jumlah) as total FROM transactions t $where_sub AND t.id_kategori=
+SELECT SUM(jumlah) as total FROM transactions t $where_sub AND t.id_kategori=
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori $where_sub ORDER BY t.tanggal ASC, t.id_transaksi ASC
+select name=
+select name=
+select id=
+SELECT * FROM reports
+
+--- .\views\log_aktivitas.php ---
+SELECT COUNT(id_log) as total FROM activity_logs
+SELECT COUNT(id_log) as total FROM activity_logs
+SELECT COUNT(id_log) as total FROM activity_logs
+SELECT COUNT(id_log) as total FROM activity_logs
+select name=
+select name=
+SELECT DISTINCT u.nama FROM activity_logs l JOIN users u ON l.id_user = u.id_user
+SELECT l.*, u.nama, u.role FROM activity_logs l JOIN users u ON l.id_user = u.id_user $where_clause ORDER BY l.id_log DESC
+
+--- .\views\pengguna.php ---
+SELECT id_user FROM users
+INSERT INTO users (nama, username, email, password, role, status_akun, id_gereja, created_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+UPDATE users SET nama=
+UPDATE users SET nama=
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT nama, status_akun FROM users
+UPDATE users SET status_akun =
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT id_user, nama, username, email, role, status_akun FROM users
+SELECT COUNT(id_user) as total FROM users
+SELECT COUNT(id_user) as total FROM users
+SELECT COUNT(id_user) as total FROM users
+SELECT * FROM users
+select name=
+select name=
+
+--- .\views\profil.php ---
+UPDATE TENANT // ======================================================== if ($_SERVER[
+SELECT logo_gereja FROM churches
+update =
+UPDATE churches SET nama_gereja =
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT * FROM churches
+
+--- .\views\profil_saya.php ---
+UPDATE DATA PERSONAL USER) // ======================================================== if ($_SERVER[
+update =
+UPDATE users SET nama =
+update =
+UPDATE users SET nama =
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT * FROM users
+
+--- .\views\proses_pencarian.php ---
+SELECT id_transaksi, jenis, jumlah, keterangan, tanggal FROM transactions
+SELECT id_laporan, periode, jenis_laporan, saldo_akhir FROM reports
+SELECT id_kategori, nama_kategori, warna_kategori, deskripsi FROM categories
+
+--- .\views\transaksi.php ---
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+DELETE FROM transactions
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori
+SELECT data_draft, waktu_simpan FROM transaction_drafts
+DELETE FROM transaction_drafts
+INSERT INTO transaction_drafts (id_user, id_gereja, data_draft, waktu_simpan)
+SELECT nama_kategori FROM categories
+UPDATE DATA TRANSAKSI $query_exe =
+UPDATE transactions SET jenis=
+INSERT INTO transactions (jenis, jumlah, tanggal, keterangan, id_kategori, id_gereja, created_at)
+DELETE FROM transaction_drafts
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+SELECT SUM(t.jumlah) as total FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori $where_clause AND t.jenis=
+SELECT SUM(t.jumlah) as total FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori $where_clause AND t.jenis=
+select name=
+select name=
+SELECT * FROM categories
+SELECT t.*, c.nama_kategori FROM transactions t LEFT JOIN categories c ON t.id_kategori = c.id_kategori $where_clause ORDER BY t.tanggal DESC, t.id_transaksi DESC
+select name=
+SELECT * FROM categories
+
+--- .\views\transparansi.php ---
+INSERT INTO transparency_links (token, id_laporan, id_gereja, status, total_views, created_at)
+INSERT INTO activity_logs (id_user, aktivitas, waktu, id_gereja)
+UPDATE transparency_links SET status=
+SELECT tl.*, r.periode, r.jenis_laporan FROM transparency_links tl LEFT JOIN reports r ON tl.id_laporan = r.id_laporan
+SELECT COUNT(id_tautan) as total FROM transparency_links
+SELECT COUNT(id_tautan) as total FROM transparency_links
+SELECT SUM(total_views) as total FROM transparency_links
+SELECT nama_gereja FROM churches
+SELECT tl.*, r.periode, r.jenis_laporan FROM transparency_links tl LEFT JOIN reports r ON tl.id_laporan = r.id_laporan
+select name=
+SELECT id_laporan, periode, jenis_laporan FROM reports
+select name=
